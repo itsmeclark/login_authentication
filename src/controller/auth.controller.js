@@ -17,7 +17,6 @@ export const addAcc =  (req, res) =>{
                         message : 'ACCOUNT CREATED',
                         error : null
                     })
-
                 })
             }
         })

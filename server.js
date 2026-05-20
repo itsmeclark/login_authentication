@@ -2,6 +2,7 @@ import express from "express";
 import AuthRoutes from "./src/routes/auth.routes.js";
 import session from "express-session";
 import dotenv from 'dotenv';
+
 dotenv.config()
 
 const app = express()
@@ -15,8 +16,8 @@ app.use(session({
         maxAge : 1000 * 60 * 60,
         httpOnly: true
     }
-
 }))
+
 app.set('views', './src/view')
 app.set('view engine', 'ejs')
 
